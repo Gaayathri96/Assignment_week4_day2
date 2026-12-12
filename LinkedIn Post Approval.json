@@ -6,7 +6,7 @@
       "name": "Topic Form",
       "webhookId": "b1d7f0a2-63c9-4e58-9a14-0f7c2d85e6b3",
       "type": "n8n-nodes-base.formTrigger",
-      "typeVersion": 2.8,
+      "typeVersion": 2.3,
       "position": [
         0,
         0
@@ -19,7 +19,6 @@
           "values": [
             {
               "fieldLabel": "Topic",
-              "fieldName": "Topic",
               "fieldType": "text",
               "placeholder": "e.g. Remote work",
               "requiredField": true
